@@ -1,0 +1,52 @@
+body {
+  background-color: wheat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  font-family: sans-serif;
+}
+
+#btn {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: yellow;
+  cursor: pointer;
+}
+#btn1 {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: red;
+  cursor: pointer;
+}
+#btn2 {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  background-color: green;
+  cursor: pointer;
+}
+
+img {
+  border-radius: 50%;
+  margin-top: 80px;
+  width: 75vw;
+  height: 75vw;
+  max-height: 300px;
+  max-width: 300px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 2rem;
+  gap: 1rem;
+}
+
+h2 {
+  text-align: center;
+}
